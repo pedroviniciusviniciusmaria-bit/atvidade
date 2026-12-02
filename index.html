@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="carta">
+        <div class="cabecalho">
+        <h2>Cadastro de aluno</h2>
+        <h4>Preencha seus dados para realizar a matricula</h4>
+        </div>
+        <label>Nome completo*</label>
+        <input id="nome" type="text" placeholder="Digite seu nome">
+        <p id="mensagem1"></p>
+        <label>Idade*</label>
+        <input id="idade" type="number" placeholder="Informe sua idade">
+        <p id="mensagem2"></p>
+        <label>E-mail*</label>
+        <input id="email" type="email" placeholder="Digite seu email">
+        <p id="mensagem3"></p>
+        <label>Telefone*</label>
+        <input id="telefone" type="tel" placeholder="(99) 99999-9999">
+        <p id="mensagem4"></p>
+        <label>Curso pretendido*</label>
+        <select id="curso">
+            <option value="">Selecione o curso</option>
+            <option value="informatica">Informática</option>
+            <option value="engenharia de software">Engenharia de software</option>
+            <option value="ciencia da computacao">Ciência da computação</option>
+        </select>
+        <p id="mensagem5"></p>
+        <label>Data de nascimento</label>
+        <input id="data" type="date" placeholder="dd/mm/aaaa">
+        <p id="mensagem6"></p>
+        <label>Turno *</label>
+        <select id="turno">
+            <option value="">Selecione o turno</option>
+            <option value="matutino">Matutino</option>
+            <option value="verspertino">Verspertino</option>
+            <option value="noturno">Noturno</option>
+        </select>
+        <p id="mensagem7"></p>
+       
+        <p>* Todos os campos são obrigatórios</p>
+        <button onclick="cadastro()">Cadastrar agora</button>
+        <button onclick="limpar()">Limpar</button>
+         <p id="mensagem8"></p>
+        <span>SENAI Imperatriz * C 2026 Todos os direitos reservados</span>
+    </div>
+</body>
+</html>
