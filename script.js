@@ -80,7 +80,7 @@ function cadastro(){
             classe="Idoso";
         }
         let p=document.getElementById("mensagem8");
-        p.innerHTML="cadastro realizado com sucesso! Classificação: "+classe;
+        p.innerHTML="Cadastro realizado com sucesso! Classificação: "+classe;
         p.style.color="green";
     }
 }

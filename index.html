@@ -11,20 +11,20 @@
     <div class="carta">
         <div class="cabecalho">
         <h2>Cadastro de aluno</h2>
-        <h4>Preencha seus dados para realizar a matricula</h4>
+        <span>Preencha seus dados para realizar a matricula</span>
         </div>
         <label>Nome completo*</label>
         <input id="nome" type="text" placeholder="Digite seu nome">
-        <p id="mensagem1"></p>
+        <p class="mensagem" id="mensagem1"></p>
         <label>Idade*</label>
         <input id="idade" type="number" placeholder="Informe sua idade">
-        <p id="mensagem2"></p>
+        <p class="mensagem" id="mensagem2"></p>
         <label>E-mail*</label>
         <input id="email" type="email" placeholder="Digite seu email">
-        <p id="mensagem3"></p>
+        <p class="mensagem" id="mensagem3"></p>
         <label>Telefone*</label>
         <input id="telefone" type="tel" placeholder="(99) 99999-9999">
-        <p id="mensagem4"></p>
+        <p class="mensagem" id="mensagem4"></p>
         <label>Curso pretendido*</label>
         <select id="curso">
             <option value="">Selecione o curso</option>
@@ -32,10 +32,10 @@
             <option value="engenharia de software">Engenharia de software</option>
             <option value="ciencia da computacao">Ciência da computação</option>
         </select>
-        <p id="mensagem5"></p>
+        <p class="mensagem" id="mensagem5"></p>
         <label>Data de nascimento</label>
         <input id="data" type="date" placeholder="dd/mm/aaaa">
-        <p id="mensagem6"></p>
+        <p class="mensagem" id="mensagem6"></p>
         <label>Turno *</label>
         <select id="turno">
             <option value="">Selecione o turno</option>
@@ -43,13 +43,14 @@
             <option value="verspertino">Verspertino</option>
             <option value="noturno">Noturno</option>
         </select>
-        <p id="mensagem7"></p>
+        <p class="mensagem" id="mensagem7"></p>
        
-        <p>* Todos os campos são obrigatórios</p>
-        <button onclick="cadastro()">Cadastrar agora</button>
-        <button onclick="limpar()">Limpar</button>
+        <p>*Todos os campos são obrigatórios</p>
+        <button class="cadastro" onclick="cadastro()">Cadastrar agora</button>
+        <br>
+        <button class="limpar" onclick="limpar()">Limpar</button>
          <p id="mensagem8"></p>
-        <span>SENAI Imperatriz * C 2026 Todos os direitos reservados</span>
+        <p class="footer">SENAI Imperatriz * C 2026 Todos os direitos reservados</p>
     </div>
 </body>
 </html>

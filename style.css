@@ -1,10 +1,11 @@
+ 
 .cabecalho{
     background: linear-gradient(to right,rgb(114, 160, 229)60%,rgb(140, 196, 236));
     padding: 2%;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
 }
-h2,h4{
+h2,span{
     margin-left: 1%;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
@@ -14,8 +15,9 @@ h2,h4{
     text-align: left;
     margin-left: 35%;
     margin-right: 35%;
-    background-color: aqua;
+    background-color: rgb(255, 255, 255);
     border-radius: 10px;
+    box-shadow: 1px 19px 19px rgba(0, 0, 0, 0.377);
 }
 h4{
     padding: 20px 10px 10px 10px;
@@ -23,10 +25,51 @@ h4{
 p{
     margin:0
 }
- label,input,select,p    {
+ label,select,p    {
     text-align: left;
     margin-left: 5%;
     margin-right:5%;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     padding: 2%;
+    border-radius: 5px;
+    
+}
+input{
+    text-align: left;
+    margin-left: 5%;
+    margin-right:5%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 2%;
+    border-radius: 5px;
+    border: 1px solid rgb(43, 42, 42);
+    
+}
+input:hover{
+    transition: transform 2s;
+    border: 1px solid rgb(1, 36, 133);
+}
+.cadastro{
+    padding: 4%;
+    margin-left: 20%;
+    margin-right: 20%;
+    background-color: rgb(178, 178, 255);
+    border: solid 1px rgba(255, 255, 255, 0);
+    border-radius: 4px;
+    
+}
+.cadastro:hover{
+    border: 1px solid black
+}
+.cadastro:active{
+    background-color: rgb(75, 98, 161);
+}
+.limpar{
+    padding: 4%;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+.footer{
+        text-align: center;
+        font-size: 13px;
+        margin-bottom: 10px;
 }
