@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body 
+    onload="aocarregar()"> <!-- função ao carregar-->
+    <div class="carta">
+        <div class="cabecalho">
+        <h2    
+            onmouseover="movermouse()"
+            onmouseout="sairmouse()">Cadastro de aluno</h2> <!-- ao mover o mouse-->
+        <span>Preencha seus dados para realizar a matricula</span>
+        </div>
+        <label>Nome completo*</label>
+        <input
+            onblur="desalaranjarnome()"
+            onfocus="alaranjarnome()"
+            id="nome"
+            type="text"
+            placeholder="Digite seu nome">
+        <p 
+            class="mensagem" 
+            id="mensagem1"></p>
+        <label>Idade*</label>
+        <input 
+            onblur="desalaranjaridade()" 
+            onfocus="alaranjaridade()" 
+            id="idade" type="number" 
+            placeholder="Informe sua idade">
+        <p class="mensagem" id="mensagem2"></p>
+        <label>E-mail*</label>
+        <input 
+            onblur="desalaranjaremail()" 
+            onfocus="alaranjaremail()" 
+            id="email" 
+            type="email" 
+            placeholder="Digite seu email">
+        <p 
+            class="mensagem" 
+            id="mensagem3"></p>
+        <label>Telefone*</label>
+        <input 
+            onblur="desalaranjartelefone()" 
+            onfocus="alaranjartelefone()" 
+            id="telefone" 
+            type="tel" 
+            placeholder="(99) 99999-9999">
+        <p 
+            class="mensagem" 
+            id="mensagem4"></p>
+        <label>Curso pretendido*</label>
+        <select 
+            onchange="cursotexto()" 
+            onblur="desalaranjarcurso()" 
+            onfocus="alaranjarcurso()" 
+            id="curso">
+            <option value="">Selecione o curso</option>
+            <option value="informatica">Informática</option>
+            <option value="engenharia de software">Engenharia de software</option>
+            <option value="ciencia da computacao">Ciência da computação</option>
+        </select>
+        <p 
+            class="mensagem" 
+            id="mensagem5"></p>
+        <label>Data de nascimento</label>
+        <input 
+            onblur="desalaranjardata()" 
+            onfocus="alaranjardata()" 
+            id="data" 
+            type="date" 
+            placeholder="DD/MM/AAAA">
+        <p 
+            class="mensagem" 
+            id="mensagem6"></p>
+        <label>Turno *</label>
+        <select 
+            onblur="desalaranjarturno()" 
+            onfocus="alaranjarturno()" 
+            id="turno">
+            <option value="">Selecione o turno</option>
+            <option value="matutino">Matutino</option>
+            <option value="verspertino">Verspertino</option>
+            <option value="noturno">Noturno</option>
+        </select>
+        <p 
+            class="mensagem" 
+            id="mensagem7"></p>
+       
+        <p>*Todos os campos são obrigatórios</p>
+        <button 
+            class="cadastro" 
+            onclick="cadastro();mudarcor()">Cadastrar agora</button>
+        <br>
+        <button 
+            class="limpar" 
+            onclick="limpar()">Limpar</button>
+        <p 
+            id="mensagem8"></p>
+        <p 
+            class="footer">SENAI Imperatriz * C 2026 Todos os direitos reservados</p>
+    </div>
+</body>
+</html>
